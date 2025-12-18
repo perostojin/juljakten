@@ -68,20 +68,11 @@ const input = document.getElementById("answerInput");
 const feedback = document.getElementById("feedback");
 const successBox = document.getElementById("successBox");
 const successText = document.getElementById("successText");
-const nextLink = document.getElementById("nextLink");
 const resetBtn = document.getElementById("resetBtn");
 
 stepBadge.textContent = `Steg ${stepNum} av ${steps.length}`;
 riddleTitle.textContent = step.title;
 riddleText.textContent = step.riddle;
-
-// Visa "Gå vidare" bara om det finns nästa steg
-if (stepNum < steps.length) {
-  nextLink.href = `?step=${stepNum + 1}`;
-  nextLink.classList.remove("hidden");
-} else {
-  nextLink.classList.add("hidden");
-}
 
 function setFeedback(msg, type) {
   feedback.textContent = msg;
