@@ -9,35 +9,35 @@ const steps = [
     riddle:
       "Jag står där julen glittrar mest, jag bär kulor och en stjärna i fest. Vad är jag?",
     answers: ["gran", "julgran", "granen"],
-    hint: "Nästa QR-kod ligger: (FYLL I PLATS HÄR) 🕵️"
+    hint: "Nästa QR-kod ligger: (Badrumsskåpet) 🕵️"
   },
   {
     title: "Gåta 2",
     riddle:
       "Jag är liten och röd, ibland med skägg så grått. Jag kommer med paket när kvällen blir blått. Vem är jag?",
-    answers: ["tomte", "jultomte", "tomten"],
-    hint: "Nästa QR-kod ligger: (FYLL I PLATS HÄR) 🕵️"
+    answers: ["tomte", "jultomten", "tomten"],
+    hint: "Nästa QR-kod ligger: (Soffan) 🕵️"
   },
   {
     title: "Gåta 3",
     riddle:
       "Jag är brun och kryddig, ofta formad med ben. Jag försvinner snabbt när någon tar en. Vad är jag?",
     answers: ["pepparkaka", "pepparkakor", "pepparkakan"],
-    hint: "Nästa QR-kod ligger: (FYLL I PLATS HÄR) 🕵️"
+    hint: "Nästa QR-kod ligger: (Tvättstugan) 🕵️"
   },
   {
     title: "Gåta 4",
     riddle:
       "Jag lyser utan att vara sol, jag värmer utan att vara spis. Jag står ofta i fönster och sprider julens frid. Vad är jag?",
     answers: ["ljus", "stearinljus", "ljuset", "värmeljus"],
-    hint: "SISTA QR-koden ligger: (FYLL I PLATS HÄR) 🕵️"
+    hint: "SISTA QR-koden ligger: (Köket) 🕵️"
   },
   {
     title: "Gåta 5",
     riddle:
       "Jag är inte en plats och inte ett djur, men jag betyder: här är slutet på er tur. Skriv ordet som betyder 'målet'!",
     answers: ["skatt", "skatten", "målet", "final"],
-    hint: "FINAL: Paketen finns gömda här: (FYLL I PLATS HÄR) 🎁"
+    hint: "FINAL: Paketen finns gömda här: (Vinden) 🎁"
   }
 ];
 
