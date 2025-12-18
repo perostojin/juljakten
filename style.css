@@ -1,0 +1,112 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 800px at 20% 10%, #224b2f, #0d1b12 60%, #070d09);
+  color: #eef6ef;
+}
+
+.card {
+  width: min(720px, 100%);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 22px;
+  backdrop-filter: blur(6px);
+}
+
+.header h1 { font-size: 2rem; letter-spacing: 0.3px; }
+.sub { opacity: 0.9; margin-top: 6px; }
+
+.step { margin-top: 18px; }
+.badge {
+  display: inline-block;
+  font-size: 0.9rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.14);
+  margin-bottom: 10px;
+}
+
+.riddle {
+  font-size: 1.15rem;
+  line-height: 1.55;
+  margin-top: 10px;
+  opacity: 0.98;
+}
+
+.form { margin-top: 16px; }
+label { display: block; margin-bottom: 8px; opacity: 0.95; }
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+input {
+  flex: 1;
+  padding: 12px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(0,0,0,0.20);
+  color: #eef6ef;
+  outline: none;
+}
+
+button {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(255,255,255,0.14);
+  color: #eef6ef;
+  cursor: pointer;
+}
+
+button:hover { background: rgba(255,255,255,0.18); }
+
+.feedback { margin-top: 10px; min-height: 20px; }
+.feedback.ok { color: #b8ffcf; }
+.feedback.no { color: #ffd0d0; }
+
+.success {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(184,255,207,0.25);
+  background: rgba(184,255,207,0.10);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.link {
+  display: inline-block;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.18);
+  text-decoration: none;
+  color: #eef6ef;
+  background: rgba(255,255,255,0.12);
+}
+
+.link:hover { background: rgba(255,255,255,0.16); }
+
+.ghost {
+  background: transparent;
+  border: 1px dashed rgba(255,255,255,0.25);
+}
+
+.hidden { display: none; }
+.footer { margin-top: 14px; opacity: 0.75; }
+.tiny { font-size: 0.85rem; }

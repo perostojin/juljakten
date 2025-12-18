@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Juljakten</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="header">
+      <h1>Juljakten</h1>
+      <p class="sub">Lös gåtan. Skriv svaret. Få nästa ledtråd.</p>
+    </header>
+
+    <section class="step">
+      <div class="badge" id="stepBadge">Steg</div>
+      <h2 id="riddleTitle">Gåta</h2>
+      <p id="riddleText" class="riddle"></p>
+
+      <form id="answerForm" class="form" autocomplete="off">
+        <label for="answerInput">Skriv svaret här:</label>
+        <div class="row">
+          <input id="answerInput" type="text" placeholder="Ditt svar…" required />
+          <button type="submit">Lås upp</button>
+        </div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+      </form>
+
+      <div id="successBox" class="success hidden">
+        <h3>Rätt!</h3>
+        <p id="successText"></p>
+
+        <div class="actions">
+          <a id="nextLink" class="link hidden" href="#">Gå vidare</a>
+          <button id="resetBtn" class="ghost" type="button">Starta om</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="tiny">Tips: Svaren är inte känsliga för stora/små bokstäver.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
