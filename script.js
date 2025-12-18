@@ -38,6 +38,20 @@ const steps = [
       "Jag är inte en plats och inte ett djur, men jag betyder: här är slutet på er tur. Skriv ordet som betyder 'målet'!",
     answers: ["skatt", "skatten", "målet", "final"],
     hint: "FINAL: Paketen finns gömda här: (Vinden) 🎁"
+  },
+  {
+    title: "Gåta 6 – Finalen",
+    riddle:
+      "Haha, lurade er 😄\n\n" +
+      "Det fanns inga paket här – bara ett brev.\n\n" +
+      "Men lugn… detta är den SISTA gåtan.\n\n" +
+      "Jag står stilla men kan ta er långt.\n" +
+      "Jag har hjul men inga ben.\n" +
+      "Bakom mig finns plats för stora saker.\n\n" +
+      "Vad är jag?",
+    answers: ["bil", "bilen"],
+    hint:
+      "🎁 FINAL: Paketen finns i BAGAGEUTRYMMET på bilen 🚗"
   }
 ];
 
