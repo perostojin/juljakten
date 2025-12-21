@@ -51,7 +51,7 @@ const steps = [
       "Vad är jag?",
     answers: ["bil", "bilen"],
     hint:
-      "🎁 FINAL: Paketen finns i BAGAGEUTRYMMET på bilen 🚗"
+      "🎁 FINAL: Paketen finns i bilen, ut och leta i bilen. 🚗"
   }
 ];
 
