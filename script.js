@@ -118,3 +118,18 @@ resetBtn.addEventListener("click", () => {
   // Starta om till steg 1
   window.location.href = "?step=1";
 });
+
+const snowContainer = document.getElementById("snow");
+
+for (let i = 0; i < 70; i++) {
+  const snowflake = document.createElement("div");
+  snowflake.className = "snowflake";
+  snowflake.textContent = "❄";
+
+  snowflake.style.left = Math.random() * 100 + "vw";
+  snowflake.style.fontSize = Math.random() * 10 + 10 + "px";
+  snowflake.style.animationDuration = Math.random() * 5 + 5 + "s";
+  snowflake.style.animationDelay = Math.random() * 5 + "s";
+
+  snowContainer.appendChild(snowflake);
+}
