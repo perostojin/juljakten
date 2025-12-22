@@ -121,7 +121,7 @@ resetBtn.addEventListener("click", () => {
 
 const snowContainer = document.getElementById("snow");
 
-for (let i = 0; i < 50; i++) {
+for (let i = 0; i < 20; i++) {
   const snowflake = document.createElement("div");
   snowflake.className = "snowflake";
   snowflake.textContent = "❄";
